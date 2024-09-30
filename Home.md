@@ -1,2 +1,3 @@
-[[Tutorial de instalação e execução]]  
-[[Regras de negócio]]
+[Tutorial de instalação e execução](https://github.com/karinasasaki/blog/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB-Tutorial-de-instala%C3%A7%C3%A3o-e-execu%C3%A7%C3%A3o)
+
+[Regras de negócio]()
