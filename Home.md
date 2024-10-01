@@ -2,4 +2,4 @@
 
 [Regras de negócio](https://github.com/karinasasaki/blog/wiki/%F0%9F%A4%9D-Regras-de-neg%C3%B3cio)
 
-[[Teste Unitário]]
+[Teste Unitário](https://github.com/karinasasaki/blog/wiki/%F0%9F%94%A8-Teste-Unit%C3%A1rio)
