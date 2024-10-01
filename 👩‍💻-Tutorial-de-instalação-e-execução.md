@@ -18,9 +18,16 @@ npm install
 
 Com tudo configurado, podemos rodar o projeto com os comandos abaixo (em terminais separados):
 
+Para rodar o Front-end:
 ~~~
 npm run dev
 ~~~
+
+Para rodar o "Back-end":
 ~~~
 json-server --watch db.json --port 3001
 ~~~
+
+Para acessar a aplicação, abra o link no navegador:
+
+[http://localhost:3000/](http://localhost:3000/)
