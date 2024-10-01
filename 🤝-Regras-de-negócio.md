@@ -41,6 +41,6 @@ Informações da tela:
 
 - Campo **Título**: Será o título da postagem, é obrigatório;
 - Campo **Autor(a)**: Será o da postagem, é opcional;
-- Campo **Conteúdo**: Será o conteúdo da postagem, cada quebra de linha será mostrado como um parágrafo.
+- Campo **Conteúdo**: Será o conteúdo da postagem, cada quebra de linha será mostrado como um parágrafo, é obrigatório.
 - A data é gerada na criação do post.
 - Possui um botão de "Postar", que persiste os dados inseridos em uma API Fictícia, e é redirecionado para a página inicial.
